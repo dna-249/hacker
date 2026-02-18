@@ -1,0 +1,21 @@
+Age_Group,Has_Job,Approved_Loan (Target)
+Young,No,No
+Young,Yes,Yes
+Young,No,No
+Young,Yes,Yes
+Young,No,No
+Middle-aged,Yes,Yes
+Middle-aged,No,No
+Middle-aged,Yes,Yes
+Middle-aged,No,No
+Middle-aged,Yes,Yes
+Senior,Yes,Yes
+Senior,No,No
+Senior,Yes,Yes
+Senior,No,No
+Senior,Yes,Yes
+Young,No,Yes (Noise)
+Middle-aged,No,No
+Senior,Yes,Yes
+Young,Yes,No (Noise)
+Middle-aged,Yes,Yes

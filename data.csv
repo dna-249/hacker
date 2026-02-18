@@ -1,0 +1,51 @@
+ID,Name,Department,Role,Salary,HireDate,Remote
+1,James Wilson,Engineering,Software Engineer,95000,2021-03-15,Yes
+2,Maria Garcia,Marketing,Specialist,72000,2020-07-22,No
+3,Robert Chen,Product,Manager,115000,2019-11-02,Yes
+4,Sarah Ahmed,Sales,Account Executive,68000,2022-01-10,No
+5,William Taylor,Engineering,DevOps,105000,2021-05-30,Yes
+6,Linda Brown,HR,Coordinator,60000,2023-02-14,No
+7,David Miller,Finance,Analyst,82000,2020-09-18,No
+8,Jennifer Davis,Product,Designer,88000,2021-11-12,Yes
+9,Richard Moore,Engineering,Data Scientist,120000,2018-04-25,Yes
+10,Elizabeth White,Sales,Lead,92000,2019-06-05,No
+11,Joseph Jackson,Marketing,Manager,98000,2020-01-30,Yes
+12,Susan Thompson,Customer Support,Specialist,55000,2022-08-14,Yes
+13,Thomas Martin,Engineering,Software Engineer,94000,2021-10-01,No
+14,Jessica Lee,Finance,Controller,110000,2017-12-12,No
+15,Christopher King,Product,Analyst,75000,2022-04-20,Yes
+16,Karen Wright,HR,Director,130000,2015-03-11,No
+17,Daniel Lopez,Sales,Account Executive,67000,2023-01-05,Yes
+18,Nancy Hill,Engineering,Software Engineer,96000,2021-07-19,No
+19,Matthew Scott,Marketing,Content Creator,64000,2022-09-22,Yes
+20,Margaret Green,Finance,Analyst,81000,2020-11-30,No
+21,Anthony Adams,Engineering,QA Lead,89000,2019-08-14,No
+22,Sandra Baker,Product,Manager,112000,2018-02-28,Yes
+23,Mark Gonzalez,Sales,Account Executive,69000,2022-11-15,No
+24,Ashley Nelson,Customer Support,Lead,65000,2021-04-03,Yes
+25,Paul Carter,Engineering,Software Engineer,97000,2020-05-12,Yes
+26,Kimberly Mitchell,Marketing,Specialist,71000,2023-03-10,No
+27,Andrew Perez,Finance,Analyst,83000,2021-06-18,No
+28,Donna Roberts,Product,Designer,87000,2022-02-14,Yes
+29,Kenneth Turner,Engineering,DevOps,108000,2019-10-25,Yes
+30,Michelle Phillips,HR,Coordinator,61000,2022-07-01,No
+31,Joshua Campbell,Sales,Lead,93000,2018-12-15,No
+32,Emily Parker,Engineering,Data Scientist,122000,2021-01-20,Yes
+33,Kevin Evans,Marketing,Manager,99000,2017-09-05,No
+34,Helen Edwards,Customer Support,Specialist,54000,2023-05-12,Yes
+35,Brian Collins,Product,Analyst,76000,2022-08-30,No
+36,Deborah Stewart,Finance,Controller,115000,2016-04-14,No
+37,George Sanchez,Engineering,Software Engineer,93000,2021-12-01,Yes
+38,Sharon Morris,Sales,Account Executive,66000,2022-10-10,No
+39,Edward Rogers,Marketing,Specialist,70000,2023-01-15,Yes
+40,Cynthia Reed,Product,Designer,89000,2020-03-22,No
+41,Ronald Cook,Engineering,Data Scientist,125000,2018-11-11,Yes
+42,Kathleen Morgan,HR,Specialist,63000,2021-09-18,No
+43,Jason Bell,Finance,Analyst,84000,2022-04-05,No
+44,Dorothy Murphy,Sales,Lead,95000,2017-07-12,Yes
+45,Jeffery Bailey,Engineering,Software Engineer,98000,2020-08-25,No
+46,Alice Rivera,Marketing,Content Creator,62000,2023-02-28,Yes
+47,Larry Cooper,Product,Manager,110000,2019-05-14,No
+48,Shirley Richardson,Finance,Analyst,80000,2022-11-01,Yes
+49,Stephen Cox,Engineering,QA Tester,72000,2023-06-10,No
+50,Christine Howard,Sales,Account Executive,68500,2021-12-19,Yes

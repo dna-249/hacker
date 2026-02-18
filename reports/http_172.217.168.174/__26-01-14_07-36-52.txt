@@ -1,0 +1,137 @@
+# Dirsearch started Wed Jan 14 07:40:10 2026 as: C:\Users\USER\numpy\venv\Scripts\dirsearch -u http://172.217.168.174/
+
+302     0B   http://172.217.168.174/%2e%2e//google.com    -> REDIRECTS TO: http://172.217.168.174//google.com
+302     0B   http://172.217.168.174/%2e%2e;/test    -> REDIRECTS TO: http://172.217.168.174/test
+302     0B   http://172.217.168.174/.%2e/%2e%2e/%2e%2e/%2e%2e/etc/passwd    -> REDIRECTS TO: http://172.217.168.174/etc/passwd
+302     0B   http://172.217.168.174/..;/    -> REDIRECTS TO: http://172.217.168.174/
+200   196B   http://172.217.168.174/.well-known/security.txt
+301   226B   http://172.217.168.174/;/admin    -> REDIRECTS TO: http://www.google.com/;/admin
+301   225B   http://172.217.168.174/;/json    -> REDIRECTS TO: http://www.google.com/;/json
+301   226B   http://172.217.168.174/;admin/    -> REDIRECTS TO: http://www.google.com/;admin/
+301   226B   http://172.217.168.174/;/login    -> REDIRECTS TO: http://www.google.com/;/login
+301   226B   http://172.217.168.174/;login/    -> REDIRECTS TO: http://www.google.com/;login/
+301   225B   http://172.217.168.174/;json/    -> REDIRECTS TO: http://www.google.com/;json/
+301   226B   http://172.217.168.174/about.html    -> REDIRECTS TO: http://172.217.168.174/about/
+301   234B   http://172.217.168.174/accessibility    -> REDIRECTS TO: http://172.217.168.174/accessibility/
+302   194B   http://172.217.168.174/accounts    -> REDIRECTS TO: http://accounts.google.com/
+302   201B   http://172.217.168.174/accounts/login.php    -> REDIRECTS TO: http://accounts.google.com/login.php
+302   194B   http://172.217.168.174/accounts/    -> REDIRECTS TO: http://accounts.google.com/
+302   202B   http://172.217.168.174/accounts/login.aspx    -> REDIRECTS TO: http://accounts.google.com/login.aspx
+302   198B   http://172.217.168.174/accounts/login    -> REDIRECTS TO: http://accounts.google.com/login
+302   201B   http://172.217.168.174/accounts/login.jsp    -> REDIRECTS TO: http://accounts.google.com/login.jsp
+302   200B   http://172.217.168.174/accounts/login.js    -> REDIRECTS TO: http://accounts.google.com/login.js
+302   200B   http://172.217.168.174/accounts/login.py    -> REDIRECTS TO: http://accounts.google.com/login.py
+302   200B   http://172.217.168.174/accounts/login.htm    -> REDIRECTS TO: http://accounts.google.com/login.htm
+302   201B   http://172.217.168.174/accounts/login.html    -> REDIRECTS TO: http://accounts.google.com/login.html
+302   200B   http://172.217.168.174/accounts/login.rb    -> REDIRECTS TO: http://accounts.google.com/login.rb
+302   202B   http://172.217.168.174/accounts/login.shtml    -> REDIRECTS TO: http://accounts.google.com/login.shtml
+302   197B   http://172.217.168.174/accounts/logon    -> REDIRECTS TO: http://accounts.google.com/logon
+302   199B   http://172.217.168.174/accounts/signin    -> REDIRECTS TO: http://accounts.google.com/signin
+301   224B   http://172.217.168.174/ads    -> REDIRECTS TO: http://172.217.168.174/ads/
+301   234B   http://172.217.168.174/advanced_search    -> REDIRECTS TO: http://www.google.com/advanced_search
+301   225B   http://172.217.168.174/adview    -> REDIRECTS TO: http://www.google.com/adview
+301   231B   http://172.217.168.174/answers/    -> REDIRECTS TO: http://answers.google.com/answers/
+301   220B   http://172.217.168.174/apis    -> REDIRECTS TO: http://code.google.com/
+200    93B   http://172.217.168.174/BingSiteAuth.xml
+302   226B   http://172.217.168.174/books    -> REDIRECTS TO: http://172.217.168.174/?hl=en
+404     2KB  http://172.217.168.174/business
+302     0B   http://172.217.168.174/calendar    -> REDIRECTS TO: http://calendar.google.com/calendar/u/0/r
+302     0B   http://172.217.168.174/cgi-bin/.%2e/%2e%2e/%2e%2e/%2e%2e/etc/passwd    -> REDIRECTS TO: http://172.217.168.174/etc/passwd
+301   228B   http://172.217.168.174/contact    -> REDIRECTS TO: http://172.217.168.174/contact/
+200   166B   http://172.217.168.174/crossdomain.xml
+301   221B   http://172.217.168.174/cs    -> REDIRECTS TO: http://www.google.com/cs
+301   221B   http://172.217.168.174/de    -> REDIRECTS TO: http://www.google.com/de
+404     1KB  http://172.217.168.174/dl
+301   221B   http://172.217.168.174/en    -> REDIRECTS TO: http://www.google.com/en
+301   221B   http://172.217.168.174/es    -> REDIRECTS TO: http://www.google.com/es
+200     1KB  http://172.217.168.174/favicon.ico
+404     2KB  http://172.217.168.174/fonts
+301   221B   http://172.217.168.174/fr    -> REDIRECTS TO: http://www.google.com/fr
+301   244B   http://172.217.168.174/health    -> REDIRECTS TO: https://www.google.com/intl/en_us/health/about/
+301   227B   http://172.217.168.174/help/    -> REDIRECTS TO: http://172.217.168.174/support
+404     2KB  http://172.217.168.174/history
+301   225B   http://172.217.168.174/home    -> REDIRECTS TO: http://172.217.168.174/home/
+200   202B   http://172.217.168.174/humans.txt
+301   225B   http://172.217.168.174/images    -> REDIRECTS TO: http://www.google.com/images
+301   229B   http://172.217.168.174/index.html    -> REDIRECTS TO: http://www.google.com/index.html
+301   221B   http://172.217.168.174/it    -> REDIRECTS TO: http://www.google.com/it
+302   285B   http://172.217.168.174/js/swfupload/swfupload.swf    -> REDIRECTS TO: http://static.googleusercontent.com/media/172.217.168.174/en//js/swfupload/swfupload.swf
+302   288B   http://172.217.168.174/js/swfupload/swfupload_f9.swf    -> REDIRECTS TO: http://static.googleusercontent.com/media/172.217.168.174/en//js/swfupload/swfupload_f9.swf
+302   294B   http://172.217.168.174/js/yui/uploader/assets/uploader.swf    -> REDIRECTS TO: http://static.googleusercontent.com/media/172.217.168.174/en//js/yui/uploader/assets/uploader.swf
+302   279B   http://172.217.168.174/js/ZeroClipboard.swf    -> REDIRECTS TO: http://static.googleusercontent.com/media/172.217.168.174/en//js/ZeroClipboard.swf
+302   281B   http://172.217.168.174/js/ZeroClipboard10.swf    -> REDIRECTS TO: http://static.googleusercontent.com/media/172.217.168.174/en//js/ZeroClipboard10.swf
+301   221B   http://172.217.168.174/lg    -> REDIRECTS TO: http://www.google.com/lg
+301   224B   http://172.217.168.174/local    -> REDIRECTS TO: http://www.google.com/local
+400     2KB  http://172.217.168.174/log
+301   225B   http://172.217.168.174/local/    -> REDIRECTS TO: http://www.google.com/local/
+301   235B   http://172.217.168.174/logos    -> REDIRECTS TO: https://www.google.com/doodles/finder/
+301   220B   http://172.217.168.174/m    -> REDIRECTS TO: http://www.google.com/m
+301   230B   http://172.217.168.174/mail    -> REDIRECTS TO: https://mail.google.com/mail/u/0/
+301   230B   http://172.217.168.174/mail/    -> REDIRECTS TO: https://mail.google.com/mail/u/0/
+301   234B   http://172.217.168.174/manifest/cache/    -> REDIRECTS TO: http://www.google.com/manifest/cache/
+301   233B   http://172.217.168.174/manifest/logs/    -> REDIRECTS TO: http://www.google.com/manifest/logs/
+301   232B   http://172.217.168.174/manifest/tmp/    -> REDIRECTS TO: http://www.google.com/manifest/tmp/
+301   223B   http://172.217.168.174/maps    -> REDIRECTS TO: http://www.google.com/maps
+301   227B   http://172.217.168.174/mobile    -> REDIRECTS TO: http://172.217.168.174/mobile/
+404    43B   http://172.217.168.174/moderator
+404    43B   http://172.217.168.174/moderator/
+404    43B   http://172.217.168.174/moderator/admin.php
+404    43B   http://172.217.168.174/moderator/admin.jsp
+404    43B   http://172.217.168.174/moderator/admin.html
+404    43B   http://172.217.168.174/moderator/admin.js
+404    43B   http://172.217.168.174/moderator/admin
+404    43B   http://172.217.168.174/moderator/login.aspx
+404    43B   http://172.217.168.174/moderator/login.js
+404    43B   http://172.217.168.174/moderator/admin.aspx
+404    43B   http://172.217.168.174/moderator/login.html
+404    43B   http://172.217.168.174/moderator/login
+404    43B   http://172.217.168.174/moderator/login.php
+404    43B   http://172.217.168.174/moderator/login.jsp
+301   233B   http://172.217.168.174/movies    -> REDIRECTS TO: http://172.217.168.174/movies/about/
+301   221B   http://172.217.168.174/mt    -> REDIRECTS TO: http://www.google.com/mt
+404     2KB  http://172.217.168.174/news
+301   221B   http://172.217.168.174/nl    -> REDIRECTS TO: http://www.google.com/nl
+200    11KB  http://172.217.168.174/partners
+301   230B   http://172.217.168.174/passwords    -> REDIRECTS TO: http://172.217.168.174/passwords/
+200   174B   http://172.217.168.174/passwords/
+301   226B   http://172.217.168.174/phone    -> REDIRECTS TO: http://172.217.168.174/phone/
+404   220B   http://172.217.168.174/ping
+301   226B   http://172.217.168.174/pixel    -> REDIRECTS TO: http://172.217.168.174/pixel/
+301   221B   http://172.217.168.174/pl    -> REDIRECTS TO: http://www.google.com/pl
+301   229B   http://172.217.168.174/policies    -> REDIRECTS TO: http://172.217.168.174/policies/
+301   226B   http://172.217.168.174/press    -> REDIRECTS TO: http://172.217.168.174/press/
+301   228B   http://172.217.168.174/privacy    -> REDIRECTS TO: http://172.217.168.174/privacy/
+200   100B   http://172.217.168.174/privacy.html
+301   227B   http://172.217.168.174/products    -> REDIRECTS TO: http://www.google.com/products
+301   241B   http://172.217.168.174/publications    -> REDIRECTS TO: https://research.google.com/pubs/papers.html
+301   233B   http://172.217.168.174/publisher    -> REDIRECTS TO: http://play.google.com/books/publish
+301   221B   http://172.217.168.174/research    -> REDIRECTS TO: https://research.google/
+302   260B   http://172.217.168.174/reviews    -> REDIRECTS TO: http://ec61de629fd078f7-354ab65d7bf.borgtask.google.com/reviews
+200     2KB  http://172.217.168.174/robots.txt
+301   221B   http://172.217.168.174/ru    -> REDIRECTS TO: http://www.google.com/ru
+301   220B   http://172.217.168.174/s    -> REDIRECTS TO: http://www.google.com/s
+404     2KB  http://172.217.168.174/save
+302   336B   http://172.217.168.174/script/jqueryplugins/dataTables/extras/TableTools/media/swf/ZeroClipboard.swf    -> REDIRECTS TO: http://static.googleusercontent.com/media/172.217.168.174/en//script/jqueryplugins/dataTables/extras/TableTools/media/swf/ZeroClipboard.swf
+301   225B   http://172.217.168.174/search    -> REDIRECTS TO: http://www.google.com/search
+301   229B   http://172.217.168.174/services    -> REDIRECTS TO: http://172.217.168.174/services/
+301   227B   http://172.217.168.174/shopping    -> REDIRECTS TO: http://www.google.com/shopping
+200   298B   http://172.217.168.174/sitemap.xml
+301   226B   http://172.217.168.174/sites    -> REDIRECTS TO: http://172.217.168.174/sites/
+301   226B   http://172.217.168.174/space    -> REDIRECTS TO: http://172.217.168.174/space/
+404   134B   http://172.217.168.174/sports
+301   224B   http://172.217.168.174/story    -> REDIRECTS TO: http://www.google.com/story
+301   226B   http://172.217.168.174/stories    -> REDIRECTS TO: http://www.google.com/stories
+301   224B   http://172.217.168.174/support    -> REDIRECTS TO: https://support.google.com/
+301   224B   http://172.217.168.174/support/    -> REDIRECTS TO: https://support.google.com/
+302   263B   http://172.217.168.174/tags    -> REDIRECTS TO: https://www.google.com/support/places/bin/answer.py?answer=1252642
+301   243B   http://172.217.168.174/technology    -> REDIRECTS TO: http://172.217.168.174/about/company/products/
+301   221B   http://172.217.168.174/tn    -> REDIRECTS TO: http://www.google.com/tn
+302   226B   http://172.217.168.174/tools    -> REDIRECTS TO: https://www.google.com/chrome
+302   226B   http://172.217.168.174/tools/    -> REDIRECTS TO: https://www.google.com/chrome
+404     2KB  http://172.217.168.174/travel
+301   221B   http://172.217.168.174/uk    -> REDIRECTS TO: http://www.google.com/uk
+301   222B   http://172.217.168.174/url    -> REDIRECTS TO: http://www.google.com/url
+301   221B   http://172.217.168.174/video    -> REDIRECTS TO: http://video.google.com/
+301   220B   http://172.217.168.174/views    -> REDIRECTS TO: https://www.google.com/
+301   231B   http://172.217.168.174/webmaster    -> REDIRECTS TO: https://www.google.com/webmasters/
+301   231B   http://172.217.168.174/webmaster/    -> REDIRECTS TO: https://www.google.com/webmasters/

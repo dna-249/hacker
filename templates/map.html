@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_07eef134e24ebd80f7c0907538a0f0cd {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_07eef134e24ebd80f7c0907538a0f0cd" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_07eef134e24ebd80f7c0907538a0f0cd = L.map(
+                "map_07eef134e24ebd80f7c0907538a0f0cd",
+                {
+                    center: [9.6000359, 7.9999721],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 9,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_4547a0c04d7da1f7d7dfa69ce21dc743 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_4547a0c04d7da1f7d7dfa69ce21dc743.addTo(map_07eef134e24ebd80f7c0907538a0f0cd);
+        
+    
+            var marker_d72f31422f8d507569f2723f492d2420 = L.marker(
+                [9.6000359, 7.9999721],
+                {
+}
+            ).addTo(map_07eef134e24ebd80f7c0907538a0f0cd);
+        
+    
+        var popup_1cf52759d3cff1bb5be7cef222ddeddc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9065c4618cd87d35b7a42c2d6b24dae3 = $(`<div id="html_9065c4618cd87d35b7a42c2d6b24dae3" style="width: 100.0%; height: 100.0%;">[{'annotations': {'DMS': {'lat': "9° 36' 0.12924'' N", 'lng': "7° 59' 59.89956'' E"}, 'MGRS': '32PLR9026461351', 'Maidenhead': 'JJ39xo94xa', 'Mercator': {'x': 890552.821, 'y': 1066585.653}, 'OSM': {'edit_url': 'https://www.openstreetmap.org/edit?relation=192787#map=17/9.60004/7.99997', 'note_url': 'https://www.openstreetmap.org/note/new#map=17/9.60004/7.99997&layers=N', 'url': 'https://www.openstreetmap.org/?mlat=9.60004&mlon=7.99997#map=17/9.60004/7.99997'}, 'UN_M49': {'regions': {'AFRICA': '002', 'NG': '566', 'SUB-SAHARAN_AFRICA': '202', 'WESTERN_AFRICA': '011', 'WORLD': '001'}, 'statistical_groupings': ['LEDC']}, 'callingcode': 234, 'currency': {'alternate_symbols': [], 'decimal_mark': '.', 'html_entity': '&#x20A6;', 'iso_code': 'NGN', 'iso_numeric': '566', 'name': 'Nigerian Naira', 'smallest_denomination': 50, 'subunit': 'Kobo', 'subunit_to_unit': 100, 'symbol': '₦', 'symbol_first': 1, 'thousands_separator': ','}, 'flag': '🇳🇬', 'geohash': 's1tww59kkb7sc8mp99k2', 'qibla': 65.07, 'roadinfo': {'drive_on': 'right', 'speed_in': 'km/h'}, 'sun': {'rise': {'apparent': 1767505560, 'astronomical': 1767501120, 'civil': 1767504240, 'nautical': 1767502680}, 'set': {'apparent': 1767547200, 'astronomical': 1767551640, 'civil': 1767548520, 'nautical': 1767550080}}, 'timezone': {'name': 'Africa/Lagos', 'now_in_dst': 0, 'offset_sec': 3600, 'offset_string': '+0100', 'short_name': 'WAT'}, 'what3words': {'words': 'backbones.leaflets.brush'}, 'wikidata': 'Q1033'}, 'bounds': {'northeast': {'lat': 13.885645, 'lng': 14.678014}, 'southwest': {'lat': 4.0690959, 'lng': 2.676932}}, 'components': {'ISO_3166-1_alpha-2': 'NG', 'ISO_3166-1_alpha-3': 'NGA', '_category': 'place', '_type': 'country', 'continent': 'Africa', 'country': 'Nigeria', 'country_code': 'ng'}, 'confidence': 1, 'formatted': 'Nigeria', 'geometry': {'lat': 9.6000359, 'lng': 7.9999721}}]</div>`)[0];
+                popup_1cf52759d3cff1bb5be7cef222ddeddc.setContent(html_9065c4618cd87d35b7a42c2d6b24dae3);
+            
+        
+
+        marker_d72f31422f8d507569f2723f492d2420.bindPopup(popup_1cf52759d3cff1bb5be7cef222ddeddc)
+        ;
+
+        
+    
+</script>
+</html>

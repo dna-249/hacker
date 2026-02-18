@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ product.name }} | Deliciously Bold</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-stone-50 text-stone-900 font-sans">
+
+    <nav class="p-6 flex justify-between items-center max-w-6xl mx-auto">
+        <h1 class="text-2xl font-bold tracking-tighter uppercase">{{ product.name }}</h1>
+        <div class="space-x-6 hidden md:block">
+            <a href="#" class="hover:text-orange-600">Shop</a>
+            <a href="#" class="hover:text-orange-600">Our Story</a>
+            <a href="/sell" class="bg-orange-600 text-white px-5 py-2 rounded-full">Order Now</a>
+        </div>
+    </nav>
+
+    <header class="max-w-6xl mx-auto px-6 py-16 md:py-24 grid md:grid-cols-2 gap-12 items-center">
+        <div>
+            <span class="text-orange-600 font-bold uppercase tracking-widest text-sm">New Arrival</span>
+            <h2 class="text-5xl md:text-7xl font-serif mt-4 mb-6 leading-tight">
+                {{ product.name }}
+            </h2>
+            <p class="text-lg text-stone-600 mb-8 leading-relaxed">
+                {{ product.description }} Hand-poured in small batches to ensure the perfect balance of sweet, heat, and smoke.
+            </p>
+            <div class="flex items-center gap-4">
+                <button class="bg-stone-900 text-white px-8 py-4 rounded-lg font-bold hover:bg-stone-800 transition">
+                    Buy Now — {{ product.price }}
+                </button>
+            </div>
+        </div>
+        <section class="bg-stone-100 py-12 px-6 rounded-xl max-w-2xl mx-auto my-10">
+    <h3 class="text-2xl font-bold mb-4">Order Your Jar</h3>
+    
+    <form action="/" method="POST" class="grid gap-4">
+        <div>
+            <label class="block text-sm font-medium mb-1">Email Address</label>
+            <input type="email" name="email" required 
+                   class="w-full p-3 border rounded-lg" placeholder="you@example.com">
+        </div>
+        
+        <div>
+            <label class="block text-sm font-medium mb-1">Quantity</label>
+            <select name="quantity" class="w-full p-3 border rounded-lg">
+                <option value="1">1 Jar</option>
+                <option value="2">2 Jars (Save 10%)</option>
+                <option value="3">3 Jars (Best Value)</option>
+            </select>
+        </div>
+
+        <button type="submit" class="bg-orange-600 text-white py-3 rounded-lg font-bold hover:bg-orange-700">
+            Complete Order
+        </button>
+    </form>
+</section>
+        <div class="bg-stone-200 aspect-square rounded-2xl flex items-center justify-center">
+            <p class="text-stone-400 italic">[ High-Res Product Image Here ]</p>
+        </div>
+    </header>
+
+    <section class="bg-white py-20">
+        <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-3 gap-12 text-center">
+            <div>
+                <div class="text-3xl mb-4">🌿</div>
+                <h3 class="text-xl font-bold mb-2">100% Organic</h3>
+                <p class="text-stone-500">Sourced from sustainable bee farms in the Pacific Northwest.</p>
+            </div>
+            <div>
+                <div class="text-3xl mb-4">🔥</div>
+                <h3 class="text-xl font-bold mb-2">Smoked Infusion</h3>
+                <p class="text-stone-500">Infused for 48 hours with real hickory-smoked chilies.</p>
+            </div>
+            <div>
+                <div class="text-3xl mb-4">🚚</div>
+                <h3 class="text-xl font-bold mb-2">Fast Shipping</h3>
+                <p class="text-stone-500">Glass-safe packaging delivered to your door in 2-3 days.</p>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
